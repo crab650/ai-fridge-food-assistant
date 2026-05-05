@@ -1,0 +1,5 @@
+item_name,item_name_vn,category,quantity,unit,buy_date,expire_date,storage_type,location,note
+雞蛋,Trung ga,蛋類,6,顆,2026-05-01,2026-05-14,冷藏,冰箱上層,料理前確認新鮮度
+香蕉,Chuoi,水果,3,根,2026-05-03,2026-05-07,常溫,餐桌,成熟後可冷凍
+青花菜,Bong cai xanh,蔬菜,1,盒,2026-05-02,2026-05-06,冷藏,蔬果抽屜,優先食用
+雞胸肉,Uc ga,肉類,2,片,2026-05-04,2026-05-08,冷藏,冰箱下層,需完全加熱
